@@ -59,7 +59,3 @@ For installation options and configuration details, see the [Installation and qu
 Contributions, bug reports, feature suggestions, and documentation improvements are welcome.
 
 Please use the GitHub repository to report issues or propose changes.
-
-## Security note
-
-Elastic Lens does not include built-in user authentication or role-based access control. Keep the dashboard bound to localhost or run it behind an appropriately secured network and authentication layer. Do not expose it directly to the public internet.
